@@ -30,5 +30,18 @@
 "loadcapturescript" : {"message" : "تحميل سكربت لاقط الصور"},
 "cannotscroll" : {"message" : "لا يمكن تمرير الصفحة <br><br/>حاول إعادة فتح هذا التبويب"},
 "takingcapture" : {"message" : "التقاط الصورة"},
-"createimage" : {"message" : "أنشاء ملف الصور"}
+"createimage" : {"message" : "أنشاء ملف الصور"},
+"new" : {"message" : "جديد"},
+"settings" : {"message" : "الإعدادات"},
+"open" : {"message" : "فتح"},
+"save" : {"message" : "حفظ"},
+"share" : {"message" : "مشاركة"},
+"nolocal" : {"message" : "لالتقاط صفحات كاملة من ملفات محلية، عليك أولًا تثبيت إضافة صغيرة."},
+"screenshot_delay" : {"message" : "تأخير الالتقاط"},
+"seconds" : {"message" : "ثانية"},
+"before_taking_screenshot" : {"message" : "قبل التقاط الصورة."},
+"must_reload_tabs" : {"message" : "يجب إعادة تحميل كل الصفحات ليصبح التغيير فعّالًا"},
+"on_this_page" : {"message" : "في هذه الصفحة."},
+"enable" : {"message" : "تفعيل"},
+"disable" : {"message" : "تعطيل"}
 }
